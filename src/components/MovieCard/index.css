@@ -1,0 +1,12 @@
+.movie-card-container {
+  list-style-type: none;
+}
+.movie-card-title {
+  font-family: 'Roboto';
+  color: red;
+  font-size: 30px;
+}
+.movie-card-rating {
+  font-family: 'Roboto';
+  font-size: 20px;
+}
